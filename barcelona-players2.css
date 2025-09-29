@@ -1,0 +1,196 @@
+#html { font-size: 10px; }
+#main {
+    height: 45rem;
+    width: 100%;
+    background-image: url(images/barcelona1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.cards {
+    position: relative;
+    transition: all 0.6s ease;
+}
+.imgs1, .imgs2 {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
+.imgs2 { z-index: 1; }
+#prev-b {
+    position: absolute;
+    border-radius: 100%;
+    top: 82.5%;
+    left: 2.5%;
+    height: 15%;
+    width: 7.5%;
+    background-color: yellow;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#prev-img {
+    height: 100%;
+    width: 100%;
+}
+#next-b {
+    position: absolute;
+    border-radius: 100%;
+    top: 82.5%;
+    left: 90%;
+    height: 15%;
+    width: 7.5%;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#next-img {
+    height: 100%;
+    width: 100%;
+}
+#card1 {
+    position: absolute;
+    top: 20%;
+    left: 37.5%;
+    height: 70%;
+    width: 25%;
+    z-index: 8;
+    transform: rotateY(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    filter: grayscale(0);
+}
+#card2 {
+    position: absolute;
+    top: 24.5%;
+    left: 70%;
+    height: 61%;
+    width: 15%;
+    z-index: 7;
+    transform: rotateY(-30deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+}
+#card3 {
+    position: absolute;
+    top: 32.5%;
+    left: 85%;
+    height: 45%;
+    width: 10%;
+    z-index: 6;
+    transform: rotateY(-45deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+}
+#card4 {
+    position: absolute;
+    top: 37.5%;
+    left: 92.5%;
+    height: 35%;
+    width: 7.5%;
+    z-index: 5;
+    transform: rotateY(-60deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+}
+#card5 {
+    position: absolute;
+    top: 37.5%;
+    left: 82.5%;
+    height: 35%;
+    width: 12.5%;
+    z-index: 4;
+    transform: rotateY(30deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+}
+#card6 {
+    position: absolute;
+    top: 41.5%;
+    left: 67.5%;
+    height: 27.5%;
+    width: 15%;
+    z-index: 3;
+    transform: rotateY(30deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+}
+#card7 {
+    position: absolute;
+    top: 45%;
+    left: 52%;
+    height: 21%;
+    width: 12.5%;
+    z-index: 2;
+    transform: rotateY(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    filter: grayscale(100%);
+}
+#card8 {
+    position: absolute;
+    top: 45%;
+    left: 35.5%;
+    height: 21%;
+    width: 12.5%;
+    z-index: 2;
+    transform: rotateY(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    filter: grayscale(100%);
+}
+#card9 {
+    position: absolute;
+    top: 41.5%;
+    left: 17.5%;
+    height: 27.5%;
+    width: 15%;
+    z-index: 3;
+    transform: rotateY(-30deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+}
+#card10 {
+    position: absolute;
+    top: 37.5%;
+    left: 5%;
+    height: 35%;
+    width: 12.5%;
+    z-index: 4;
+    transform: rotateY(-30deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+}
+#card11 {
+    position: absolute;
+    top: 37.5%;
+    left: 0;
+    height: 35%;
+    width: 7.5%;
+    z-index: 5;
+    transform: rotateY(60deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+}
+#card12 {
+    position: absolute;
+    top: 32.5%;
+    left: 5%;
+    height: 45%;
+    width: 10%;
+    z-index: 6;
+    transform: rotateY(45deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+}
+#card13 {
+    position: absolute;
+    top: 24.5%;
+    left: 15%;
+    height: 61%;
+    width: 15%;
+    z-index: 7;
+    transform: rotateY(30deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+}

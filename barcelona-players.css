@@ -1,0 +1,2204 @@
+#html { font-size: 10px; }
+#main {
+    height: 45rem;
+    width: 100%;
+    background-image: url(images/barcelona1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.cards {
+    position: relative;
+}
+.imgs1, .imgs2 {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
+.imgs2 { z-index: 1; }
+#card1 {
+    position: absolute;
+    top: 20%;
+    left: 37.5%;
+    height: 70%;
+    width: 25%;
+    z-index: 8;
+    transform: rotateY(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    filter: grayscale(0);
+    animation: card1 20s none infinite;
+}
+#card2 {
+    position: absolute;
+    top: 24.5%;
+    left: 70%;
+    height: 61%;
+    width: 15%;
+    z-index: 7;
+    transform: rotateY(-30deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+    animation: card2 20s none infinite;
+}
+#card3 {
+    position: absolute;
+    top: 32.5%;
+    left: 85%;
+    height: 45%;
+    width: 10%;
+    z-index: 6;
+    transform: rotateY(-45deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+    animation: card3 20s none infinite;
+}
+#card4 {
+    position: absolute;
+    top: 37.5%;
+    left: 92.5%;
+    height: 35%;
+    width: 7.5%;
+    z-index: 5;
+    transform: rotateY(-60deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+    animation: card4 20s none infinite;
+}
+#card5 {
+    position: absolute;
+    top: 37.5%;
+    left: 82.5%;
+    height: 35%;
+    width: 12.5%;
+    z-index: 4;
+    transform: rotateY(30deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+    animation: card5 20s none infinite;
+}
+#card6 {
+    position: absolute;
+    top: 41.5%;
+    left: 67.5%;
+    height: 27.5%;
+    width: 15%;
+    z-index: 3;
+    transform: rotateY(30deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+    animation: card6 20s none infinite;
+}
+#card7 {
+    position: absolute;
+    top: 45%;
+    left: 52%;
+    height: 21%;
+    width: 12.5%;
+    z-index: 2;
+    transform: rotateY(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    filter: grayscale(100%);
+    animation: card7 20s none infinite;
+}
+#card8 {
+    position: absolute;
+    top: 45%;
+    left: 35.5%;
+    height: 21%;
+    width: 12.5%;
+    z-index: 2;
+    transform: rotateY(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    filter: grayscale(100%);
+    animation: card8 20s none infinite;
+}
+#card9 {
+    position: absolute;
+    top: 41.5%;
+    left: 17.5%;
+    height: 27.5%;
+    width: 15%;
+    z-index: 3;
+    transform: rotateY(-30deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+    animation: card9 20s none infinite;
+}
+#card10 {
+    position: absolute;
+    top: 37.5%;
+    left: 5%;
+    height: 35%;
+    width: 12.5%;
+    z-index: 4;
+    transform: rotateY(-30deg);
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    filter: grayscale(100%);
+    animation: card10 20s none infinite;
+}
+#card11 {
+    position: absolute;
+    top: 37.5%;
+    left: 0;
+    height: 35%;
+    width: 7.5%;
+    z-index: 5;
+    transform: rotateY(60deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+    animation: card11 20s none infinite;
+}
+#card12 {
+    position: absolute;
+    top: 32.5%;
+    left: 5%;
+    height: 45%;
+    width: 10%;
+    z-index: 6;
+    transform: rotateY(45deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+    animation: card12 20s none infinite;
+}
+#card13 {
+    position: absolute;
+    top: 24.5%;
+    left: 15%;
+    height: 61%;
+    width: 15%;
+    z-index: 7;
+    transform: rotateY(30deg);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+    filter: grayscale(100%);
+    animation: card13 20s none infinite;
+}
+@keyframes card1 {
+    0% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    7.69% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+}
+@keyframes card2 {
+    0% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    100% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card3 {
+    0% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    92.28% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card4 {
+    0% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    84.59% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card5 {
+    0% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    76.9% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card6 {
+    0% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    69.21% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card7 {
+    0% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    61.52% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card8 {
+    0% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    53.83% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card9 {
+    0% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    46.14% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card10 {
+    0% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    38.45% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card11 {
+    0% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    30.76% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card12 {
+    0% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    15.38% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    23.07% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+}
+@keyframes card13 {
+    0% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    7.69% {
+        position: absolute;
+        top: 20%;
+        left: 37.5%;
+        height: 70%;
+        width: 25%;
+        z-index: 8;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(0);
+    }
+    15.38% {
+        position: absolute;
+        top: 24.5%;
+        left: 70%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    23.07% {
+        position: absolute;
+        top: 32.5%;
+        left: 85%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(-45deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    30.76% {
+        position: absolute;
+        top: 37.5%;
+        left: 92.5%;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(-60deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    38.45% {
+        position: absolute;
+        top: 37.5%;
+        left: 82.5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    46.14% {
+        position: absolute;
+        top: 41.5%;
+        left: 67.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    53.83% {
+        position: absolute;
+        top: 45%;
+        left: 52%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    61.52% {
+        position: absolute;
+        top: 45%;
+        left: 35.5%;
+        height: 21%;
+        width: 12.5%;
+        z-index: 2;
+        transform: rotateY(0);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        filter: grayscale(100%);
+    }
+    69.21% {
+        position: absolute;
+        top: 41.5%;
+        left: 17.5%;
+        height: 27.5%;
+        width: 15%;
+        z-index: 3;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    76.9% {
+        position: absolute;
+        top: 37.5%;
+        left: 5%;
+        height: 35%;
+        width: 12.5%;
+        z-index: 4;
+        transform: rotateY(-30deg);
+        clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+        filter: grayscale(100%);
+    }
+    84.59% {
+        position: absolute;
+        top: 37.5%;
+        left: 0;
+        height: 35%;
+        width: 7.5%;
+        z-index: 5;
+        transform: rotateY(60deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    92.28% {
+        position: absolute;
+        top: 32.5%;
+        left: 5%;
+        height: 45%;
+        width: 10%;
+        z-index: 6;
+        transform: rotateY(45deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+    100% {
+        position: absolute;
+        top: 24.5%;
+        left: 15%;
+        height: 61%;
+        width: 15%;
+        z-index: 7;
+        transform: rotateY(30deg);
+        clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%);
+        filter: grayscale(100%);
+    }
+}
